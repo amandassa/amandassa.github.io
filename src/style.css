@@ -11411,31 +11411,59 @@ section.resume-section .resume-section-content {
 }
 /* Projetos */
 .lista-projetos {
-  margin: 0 5% 0 5%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 576px) {
+  .lista-projetos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1200px) {
+  .lista-projetos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .lista-projetos li {
   background: white;
-  display: inline-block;
   text-align: center;
-  width: 300px;
-  height: 300px;
-  vertical-align: top;
-  margin: 2% 1.5%;
-  padding: 1em 2em 2em;
-  box-sizing: border-box;
-  border: 2px solid white;
   border-radius: 10px;
   transition: 400ms;
 }
 
 .lista-projetos li:hover {
-  transform: scale(1.1);
+  transform: scale(1.05);
+}
+
+.projeto-card {
+  display: block;
+  height: 100%;
+  padding: 1em 1.5em 1.5em;
+  color: inherit;
+}
+a.projeto-card:hover {
+  color: inherit;
 }
 
 .imagens-projetos {
   height: 120px;
+  max-width: 100%;
+  object-fit: contain;
   margin-bottom: 20px;
+}
+
+.projeto-card .icone-projeto {
+  display: block;
+  height: 120px;
+  width: auto;
+  margin: 0 auto 20px;
+  color: #002c72;
 }
 
 .titulos-projetos {
@@ -11465,4 +11493,68 @@ section.resume-section .resume-section-content {
     height: 60px;
     text-align: center;
     padding: 0 0 3em;
+}
+/* Language toggle (ENG / BRA) */
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.lang-switch button {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.8);
+  border: 0;
+  padding: 0.3rem 0.85rem;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.15rem;
+  cursor: pointer;
+}
+.lang-switch button:hover {
+  color: #fff;
+}
+.lang-switch button[aria-pressed=true] {
+  background: #fff;
+  color: rgb(var(--bs-primary-rgb));
+}
+.lang-switch button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+}
+@media (max-width: 991.98px) {
+  #sideNav .navbar-brand {
+    font-size: 1rem;
+    margin-right: 0.5rem;
+  }
+  #sideNav .lang-switch {
+    order: 1;
+    margin-left: auto;
+    margin-right: 0.75rem;
+  }
+  #sideNav .lang-switch button {
+    padding: 0.25rem 0.55rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.1rem;
+  }
+  #sideNav .navbar-toggler {
+    order: 2;
+  }
+  #sideNav .navbar-collapse {
+    order: 3;
+  }
+}
+@media (min-width: 992px) {
+  #sideNav .lang-switch {
+    margin: 0 auto 1.5rem;
+  }
+}
+@media (max-width: 389.98px) {
+  #sideNav .lang-switch {
+    margin-right: 0.5rem;
+  }
+  #sideNav .navbar-toggler {
+    font-size: 1rem;
+    padding: 0.25rem 0.5rem;
+  }
 }

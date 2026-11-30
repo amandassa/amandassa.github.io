@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Amanda</title>
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.14.0/devicon.min.css">
+        <meta name="description" content="Amanda Silva Santos: software quality assurance and software engineering portfolio." />
+        <meta name="author" content="Amanda Silva Santos" />
+        <title>Amanda Silva Santos</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
         <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👩🏻‍🎓</text></svg>">        <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v5.15.4/js/all.js" crossorigin="anonymous"></script>
         <!-- Google fonts-->
@@ -14,33 +14,38 @@
         <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="src/style.css" rel="stylesheet" />
-    
+
         <meta property="og:title" content="Amanda Silva Santos" />
         <meta property="og:type" content="website" />
-        <meta property="og:description" content="Portfolio" />
+        <meta property="og:description" content="Software quality assurance and software engineering portfolio" />
         <meta property="og:url" content="https://amandassa.github.io/" />
         <meta property="og:image" content="https://amandassa.github.io/img/avatar.png" />
-    
+
     </head>
-    
+
     <body id="page-top">
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
             <a class="navbar-brand js-scroll-trigger" href="#page-top">
                 <span class="d-block d-lg-none">Amanda Silva Santos</span>
                 <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2"
-                        src="img/avatar.png" alt="Foto de perfil"/></span>
+                        src="img/avatar.png" alt="Profile photo" data-i18n-alt="nav.photoAlt"/></span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
                 aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span
                     class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">Sobre</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Formação</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about" data-i18n="nav.about">About</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience" data-i18n="nav.experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education" data-i18n="nav.education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills" data-i18n="nav.skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects" data-i18n="nav.projects">Projects</a></li>
                 </ul>
+            </div>
+            <div class="lang-switch" role="group" aria-label="Language / Idioma">
+                <button type="button" data-lang="en" aria-pressed="true" title="English">ENG</button>
+                <button type="button" data-lang="pt" aria-pressed="false" title="Português (Brasil)">BRA</button>
             </div>
         </nav>
         <!-- Page Content-->
@@ -53,126 +58,208 @@
                         <span class="text-primary">Silva</span>
                     </h1>
                     <div class="subheading mb-5">
-                        Feira de Santana
+                        <span data-i18n="about.title">Computer Engineer</span>
                         <br>
-                        <a href="mailto:name@email.com">amandassa504@gmail.com</a>
+                        <a href="mailto:amandassa504@gmail.com">amandassa504@gmail.com</a>
                     </div>
-                    <p class="lead mb-5">Desenvolvedora em desenvolvimento</p>
+                    <p class="lead mb-3" data-i18n="about.lead">Software quality assurance and software engineering.</p>
+                    <p class="mb-5" data-i18n="about.text">
+                        I work on both sides of building software: making sure it works, and writing it.
+                        I care about clean code, software quality and continuous improvement.
+                    </p>
                     <div class="social-icons">
                         <a class="social-icon" href="https://linkedin.com/in/amandassa/"><i class="fab fa-linkedin-in"></i></a>
                         <a class="social-icon" href="https://github.com/amandassa"><i class="fab fa-github"></i></a>
                     </div>
                 </div>
             </section>
+            <!-- Experience-->
+            <section class="resume-section" id="experience">
+                <div class="resume-section-content">
+                    <h2 class="mb-5" data-i18n="exp.title">Experience</h2>
+                    <h3 class="mb-4">testRigor</h3>
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="subheading mb-2">Team Lead</div>
+                        <div class="flex-shrink-0"><span class="text-primary" data-i18n="exp.leadDates">Jun 2025 - Present</span></div>
+                    </div>
+                    <ul class="mb-4">
+                        <li data-i18n="exp.lead1">Lead a multicultural team of 3 QA professionals across up to 2 concurrent projects, setting priorities, assigning work and tracking delivery.</li>
+                        <li data-i18n="exp.lead2">Mentor junior analysts and interns, balancing technical guidance and independent problem-solving with project delivery.</li>
+                        <li data-i18n="exp.lead3">Define testing goals with clients and serve as their technical point of contact for requirements, automation strategy, setup and integration challenges.</li>
+                        <li data-i18n="exp.lead4">Use AI-assisted analysis to identify coverage gaps and generate test scenarios; review and prioritize outputs by risk and business impact.</li>
+                    </ul>
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="subheading mb-2">Software Quality Assurance Engineer</div>
+                        <div class="flex-shrink-0"><span class="text-primary" data-i18n="exp.engDates">Apr 2025 - Jun 2025</span></div>
+                    </div>
+                    <ul class="mb-4">
+                        <li data-i18n="exp.eng1">Developed client-specific CI/CD integrations for automated, multiplatform testing and maintained test automation frameworks.</li>
+                        <li data-i18n="exp.eng2">Translated requirements into test plans and SDD scenarios; executed functional, exploratory and regression tests, assessed release readiness and signed off releases.</li>
+                    </ul>
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <div class="subheading mb-2">Software Quality Assurance Intern</div>
+                        <div class="flex-shrink-0"><span class="text-primary" data-i18n="exp.internDates">Apr 2024 - Apr 2025</span></div>
+                    </div>
+                    <ul class="mb-4">
+                        <li data-i18n="exp.intern1">Built and maintained automated test suites for web, mobile, desktop, API and mainframe features; investigated failures and tracked defect fixes with Engineering.</li>
+                    </ul>
+
+                    <p data-i18n="exp.contribution"><strong>Engineering contribution at testRigor:</strong> I develop and maintain the CLI in TypeScript, building new features, ensuring its integration with the tunneling service, writing its automated tests and maintaining its CI/CD pipeline.</p>
+                </div>
+            </section>
             <!-- Education-->
             <section class="resume-section" id="education">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Formação</h2>
+                    <h2 class="mb-5" data-i18n="edu.title">Education</h2>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">
-                            <h3 class="mb-0">Engenharia de Computação</h3>
-                            <div class="subheading mb-3">Bacharelado</div>
-                            <div>Universidade Estadual de Feira de Santana</div>
+                            <h3 class="mb-0" data-i18n="edu.degree">Computer Engineering</h3>
+                            <div class="subheading mb-3" data-i18n="edu.university">State University of Feira de Santana (UEFS)</div>
+                            <p data-i18n="edu.pbl">The Problem-Based Learning curriculum at UEFS encouraged independent problem-solving and collaborative engineering projects.
+                                Through practical and collaborative projects, I developed competencies in software engineering, software testing, object-oriented design, 
+                                programming (C, Python, and Java), and database management (SQL), as well as fundamental development skills on Hardware Systems. 
+                                This educational approach allowed me to strengthen my communication, organizational, and analytical skills while providing practical
+                                 experience with agile methodologies such as Scrum and fostering the ability to independently acquire and apply new technical knowledge.</p>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2019-Atual</span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0" data-i18n="edu.bootcamp">Back-end Development Bootcamp in Node.js</h3>
+                            <div class="subheading mb-3" data-i18n="edu.bootcampOrgs">Alura, Nubank and Cubos Academy</div>
+                            <p data-i18n="edu.bootcampText">I was selected among over 7,000 students for this 6-month (375-hour) professional training program, offered through a partnership between
+                                Nubank, Cubos Academy and Alura. It covered JavaScript fundamentals, object-oriented programming with Node.js, REST APIs,
+                                SQL and databases, data streaming, unit and integration testing, deployment, documentation, Git and GitHub. 
+                                I also received direct mentorship and feedback from a Nubank Software Engineer throughout the process.</p>
+                        </div>
                     </div>
                     <div class="d-flex flex-column flex-md-row justify-content-between">
                         <div class="flex-grow-1">
-                            <h3 class="mb-0">Inglês</h3>
-                            <div class="subheading mb-3">Michigan Language Assessment</div>
+                            <h3 class="mb-0" data-i18n="edu.english">English</h3>
+                            <div class="subheading mb-3">Michigan English Test</div>
                             <div>Fisk Idiomas</div>
                             <p>CEFR: C1</p>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">2019</span></div>
                     </div>
                 </div>
             </section>
             <!-- Skills-->
             <section class="resume-section" id="skills">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Skills</h2>
-                    <div class="subheading mb-3">Linguagens e Ferramentas</div>
+                    <h2 class="mb-5" data-i18n="skills.title">Skills</h2>
+                    <div class="subheading mb-3" data-i18n="skills.tools">Languages and Tools</div>
                     <ul class="list-inline dev-icons">
-                        <li class="list-inline-item"><i class="fab fa-react"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-java"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-js-square"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-python"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-php"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-laravel"></i></li>
-                        <li class="list-inline-item"><i class="devicon-mysql-plain"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-git-square"></i></li>
-                        <li class="list-inline-item"><i class='fab fa-docker'></i></li>
+                        <li class="list-inline-item" title="Python"><i class="devicon-python-plain"></i></li>
+                        <li class="list-inline-item" title="JavaScript"><i class="devicon-javascript-plain"></i></li>
+                        <li class="list-inline-item" title="TypeScript"><i class="devicon-typescript-plain"></i></li>
+                        <li class="list-inline-item" title="Java"><i class="devicon-java-plain"></i></li>
+                        <li class="list-inline-item" title="Node.js"><i class="devicon-nodejs-plain"></i></li>
+                        <li class="list-inline-item" title="Express"><i class="devicon-express-original"></i></li>
+                        <li class="list-inline-item" title="React"><i class="devicon-react-original"></i></li>
+                        <li class="list-inline-item" title="HTML5"><i class="devicon-html5-plain"></i></li>
+                        <li class="list-inline-item" title="CSS3"><i class="devicon-css3-plain"></i></li>
+                        <li class="list-inline-item" title="PHP"><i class="devicon-php-plain"></i></li>
+                        <li class="list-inline-item" title="Laravel"><i class="devicon-laravel-original"></i></li>
+                        <li class="list-inline-item" title="MySQL"><i class="devicon-mysql-plain"></i></li>
+                        <li class="list-inline-item" title="MongoDB"><i class="devicon-mongodb-plain"></i></li>
+                        <li class="list-inline-item" title="Playwright"><i class="devicon-playwright-plain"></i></li>
+                        <li class="list-inline-item" title="Selenium"><i class="devicon-selenium-original"></i></li>
+                        <li class="list-inline-item" title="AWS"><i class="devicon-amazonwebservices-plain"></i></li>
+                        <li class="list-inline-item" title="Docker"><i class="devicon-docker-plain"></i></li>
+                        <li class="list-inline-item" title="GitHub Actions"><i class="devicon-githubactions-plain"></i></li>
+                        <li class="list-inline-item" title="Git"><i class="devicon-git-plain"></i></li>
+                        <li class="list-inline-item" title="GitHub"><i class="devicon-github-original"></i></li>
                     </ul>
-                </section>
+                    <ul class="list-unstyled mt-4 mb-0">
+                        <li class="mb-2" data-i18n="skills.dev"><strong>Software development:</strong> Python, JavaScript, TypeScript, Node.js, Express, REST APIs, JWT authentication, React, Java EE, PHP, Laravel, Flask, HTML, CSS, HTTP</li>
+                        <li class="mb-2" data-i18n="skills.data"><strong>Data:</strong> SQL, MySQL, MongoDB, data modeling, data analysis</li>
+                        <li class="mb-2" data-i18n="skills.qa"><strong>Quality assurance:</strong> Playwright, Selenium, test automation, unit and integration testing, API testing, BDD, SDD, test planning, functional, exploratory and regression testing</li>
+                        <li class="mb-2" data-i18n="skills.cicd"><strong>CI/CD and tools:</strong> GitHub Actions, Docker, Git (branching strategies, pull requests), GitHub</li>
+                        <li class="mb-2" data-i18n="skills.cloud"><strong>Cloud and networks:</strong> AWS, 5G and wireless networks</li>
+                        <li class="mb-2" data-i18n="skills.leadership"><strong>Leadership and collaboration:</strong> team leadership, project management, mentoring, teamwork</li>
+                        <li class="mb-2" data-i18n="skills.practices"><strong>Practices:</strong> Specification-Driven Development (SDD), Clean Code, AI-assisted testing</li>
+                    </ul>
+                </div>
+            </section>
             <!-- Projects-->
             <section class="resume-section" id="projects">
                 <div class="resume-section-content">
-                    <h2 class="mb-5">Projetos</h2>
-                    <p class="lead mb-5">Acompanhe meus projetos! :) </p>
+                    <h2 class="mb-5" data-i18n="proj.title">Projects</h2>
+                    <p class="lead mb-5" data-i18n="proj.lead">Projects I built or contributed to, solo and in teams.</p>
                     <ul class="lista-projetos">
-                        <a href="https://linhas-de-onibus-baianas.onrender.com/">
-                            <li>
-                                <img src="img/buzubahia-mapa.png" class="imagens-projetos">
-                                <a href="https://linhas-de-onibus-baianas.onrender.com/"><h5 class="titulos-projetos">Buzu Bahia</h5></a>
-                                <p class="descricao-projetos">
-                                    As linhas de ônibus da Bahia organizadas em uma ferramenta prática de busca em ReactJS.
-                                </p>
-                            </li>
-                        </a>
-                        <a href="https://github.com/amandassa/monitoramento-ambiental">
-                            <li>
-                                <img src="img/remota_gif.gif" class="imagens-projetos">
-                                <a href="https://github.com/amandassa/monitoramento-ambiental"><h5 class="titulos-projetos">Sistema DHT11</h5></a>
-                                <p class="descricao-projetos">
-                                    Sistema de monitoramento ambiental remoto com Raspberry PI Zero e Python Flask.
-                                </p>
-                            </li>
-                        </a>
-                        <a href="https://github.com/amandassa/DBR-engenho-de-busca">
-                            <li>
-                                <img src="img/mysql.png" class="imagens-projetos">
-                                <a href="https://github.com/amandassa/DBR-engenho-de-busca"><h5 class="titulos-projetos">Engenho de Busca</h5></a>
-                                <p class="descricao-projetos">
-                                    Módulo de armazenamento do Engenho de Busca de Resoluções da UEFS com MySQL e ExpressJS
-                                </p>
-                            </li>
-                        </a>
-                        <a href="https://github.com/amandassa/hidrometro-inteligente">
-                            <li>
-                                <img src="img/diagrama.jpg" class="imagens-projetos">
-                                <a href="https://github.com/amandassa/hidrometro-inteligente"><h5 class="titulos-projetos">Sistema distribuído em névoa</h5></a>
-                                <p class="descricao-projetos">
-                                    Consumo de água de cidades inteligentes com Java e Docker
-                                </p>
-                            </li>
-                        </a>
-                        <a href="https://github.com/amandassa/BusOn">
-                            <li>
-                                <img src="img/buson.png" class="imagens-projetos">
-                                <a href="https://github.com/amandassa/BusOn"><h5 class="titulos-projetos">BusOn</h5></a>
-                                <p class="descricao-projetos">
-                                    Plataforma de compra, vendas e gerenciamento de passagens de ônibus com Laravel
-                                </p>
-                            </li>
-                        </a>
-                        <a href="Pongbolim/">
-                            <li>
-                                <img src="img/pongbolim.png" class="imagens-projetos">
-                                <a href="Pongbolim/"><h5 class="titulos-projetos">
-                                    PongBolim</h5></a>
-                                <p class="descricao-projetos">
-                                    Mistura do clássico Pong com o tradicional Totó ou Pebolim em JavaScript
-                                </p>
-                            </li>
-                        </a>
+                        <li>
+                            <div class="projeto-card">
+                                <img src="img/reconheca.png" class="imagens-projetos" alt="">
+                                <h5 class="titulos-projetos">Reconheça NEWS2</h5>
+                                <p class="descricao-projetos" data-i18n="proj.reconhecaDesc">Now used by two major public hospitals in the state of Bahia, Brazil, to flag early signs of clinical decline in patients.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <a class="projeto-card" href="https://github.com/amandassa/calculadora-visual">
+                                <img src="img/calculadora-visual.jpg" class="imagens-projetos" alt="">
+                                <h5 class="titulos-projetos" data-i18n="proj.calcTitle">Visual Calculator</h5>
+                                <p class="descricao-projetos" data-i18n="proj.calcDesc">Calculator that reads numbers signed in Brazilian Sign Language, using Python and OpenCV.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="projeto-card" href="https://github.com/amandassa/marketplaceDistribuido">
+                                <i class="fas fa-store icone-projeto" aria-hidden="true"></i>
+                                <h5 class="titulos-projetos" data-i18n="proj.marketTitle">Distributed Marketplace</h5>
+                                <p class="descricao-projetos" data-i18n="proj.marketDesc">Distributed sports-jersey marketplace with Flask servers, REST communication and Lamport's algorithm.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="projeto-card" href="https://linhas-de-onibus-baianas.onrender.com/">
+                                <img src="img/buzubahia-mapa.png" class="imagens-projetos" alt="">
+                                <h5 class="titulos-projetos">Buzu Bahia</h5>
+                                <p class="descricao-projetos" data-i18n="proj.buzuDesc">Bus lines across Bahia, organized into a practical search tool built with ReactJS.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="projeto-card" href="https://github.com/amandassa/monitoramento-ambiental">
+                                <img src="img/remota_gif.gif" class="imagens-projetos" alt="">
+                                <h5 class="titulos-projetos" data-i18n="proj.dhtTitle">DHT11 System</h5>
+                                <p class="descricao-projetos" data-i18n="proj.dhtDesc">Remote environmental monitoring system with a Raspberry Pi Zero and Python Flask.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="projeto-card" href="https://github.com/amandassa/DBR-engenho-de-busca">
+                                <img src="img/mysql.png" class="imagens-projetos" alt="">
+                                <h5 class="titulos-projetos" data-i18n="proj.searchTitle">Search Engine</h5>
+                                <p class="descricao-projetos" data-i18n="proj.searchDesc">Storage module for UEFS's institutional documents search engine, built with MySQL and ExpressJS.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="projeto-card" href="https://github.com/amandassa/hidrometro-inteligente">
+                                <img src="img/diagrama.jpg" class="imagens-projetos" alt="">
+                                <h5 class="titulos-projetos" data-i18n="proj.fogTitle">Fog Distributed System</h5>
+                                <p class="descricao-projetos" data-i18n="proj.fogDesc">Water consumption monitoring for smart cities with Java and Docker.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="projeto-card" href="https://github.com/amandassa/BusOn">
+                                <img src="img/buson.png" class="imagens-projetos" alt="">
+                                <h5 class="titulos-projetos">BusOn</h5>
+                                <p class="descricao-projetos" data-i18n="proj.busonDesc">Platform for buying, selling and managing bus tickets, built with Laravel.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="projeto-card" href="Pongbolim/">
+                                <img src="img/pongbolim.png" class="imagens-projetos" alt="">
+                                <h5 class="titulos-projetos">PongBolim</h5>
+                                <p class="descricao-projetos" data-i18n="proj.pongDesc">A mix of classic Pong and foosball, written in JavaScript.</p>
+                            </a>
+                        </li>
                     </ul>
                 </div>
             </section>
         </div>
         <!-- Bootstrap core JS-->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Language toggle (English is the default, written in the HTML above)-->
+        <script src="src/i18n.js"></script>
         <!-- Core theme JS-->
         <script src="src/scripts.js"></script>
     </body>
